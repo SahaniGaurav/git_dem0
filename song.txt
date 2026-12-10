@@ -1,6 +1,10 @@
 <<<<<<< HEAD
-Gaurav Sahani
+
 =======
 NIt kurukshetra,hrayana
 MCA
+<<<<<<< HEAD
 >>>>>>> 18d6847937dd010ebbc4b61be2372ae76d5c84de
+=======
+Almora,uttarakhand
+>>>>>>> 384e6eee3bcab778e397954d076dd6205b1c170a
